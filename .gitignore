@@ -1,0 +1,6 @@
+venv/
+alerts/
+__pycache__/
+*.pt
+*.mp4
+*.jpg
